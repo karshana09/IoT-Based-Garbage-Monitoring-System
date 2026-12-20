@@ -51,10 +51,6 @@ The ultrasonic sensor measures the garbage level inside the dustbin. The MQ-2 se
 - Remote monitoring.
 - Helps prevent garbage overflow.
 
-## 9. Source Code
-
-The Arduino source code will be added to this repository as a separate `.ino` file.
-
-## 10. Conclusion
+## 9. Conclusion
 
 The IoT Based Garbage Monitoring System provides an efficient solution for monitoring garbage levels and detecting harmful gases. It reduces manual inspection and supports cleaner surroundings and smarter waste management.
